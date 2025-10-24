@@ -1,0 +1,95 @@
+{
+  "name": "Café La Tienda",
+  "tagline": "Your Neighborhood Café in the Heart of Kreuzberg",
+  "address": {
+    "street": "Liegnitzer Str. 24",
+    "city": "Berlin",
+    "postal": "10999",
+    "district": "Kreuzberg",
+    "country": "Deutschland"
+  },
+  "contact": {
+    "phone": "+49 178 8536647",
+    "phone_display": "+49 178 8536647",
+    "email": "",
+    "facebook": "https://de-de.facebook.com/latiendadelbarrio/"
+  },
+  "hours": {
+    "note": "Chess meetups every Sunday 15:00-20:00"
+  },
+  "rating": {
+    "google": "4.9",
+    "total_reviews": "Multiple positive reviews",
+    "food": 5,
+    "service": 5,
+    "atmosphere": 5
+  },
+  "price_range": "€10-20 per person",
+  "specialties": [
+    "Great Coffee",
+    "Daily Surprise Dishes (Meat & Vegetarian)",
+    "Perfectly Cooked Salads",
+    "Berliner Pastries",
+    "Warm and Welcoming Atmosphere"
+  ],
+  "features": [
+    "Good Coffee",
+    "Breakfast",
+    "Lunch",
+    "Solo Dining Friendly",
+    "Chess Club Meetups",
+    "Vegetarian Options",
+    "Neighborhood Vibe"
+  ],
+  "description": "Café La Tienda is a warm and welcoming neighborhood café in Berlin-Kreuzberg, run by Omar who is known for his incredible kindness and hospitality. Every day brings a surprise dish with both meat and vegetarian options. The café is the perfect spot to rest after a walk around Görlitzer Park, offering great coffee, delicious salads, and traditional Berliner pastries in a peaceful and friendly atmosphere.",
+  "about": {
+    "intro": "Welcome to Café La Tienda, your home away from home in the vibrant neighborhood of Kreuzberg. Since opening our doors, we've been dedicated to creating a warm, welcoming space where everyone feels at home.",
+    "owner": "Omar, the heart and soul of Café La Tienda, brings warmth and authenticity to every cup of coffee and every dish served. His daily surprise menu ensures that each visit brings something new and delightful.",
+    "community": "We're more than just a café – we're a community hub. From our Sunday chess meetups to our daily regulars, Café La Tienda is where neighbors become friends.",
+    "philosophy": "We believe in simple pleasures: great coffee, fresh food made with care, and genuine human connection. Whether you're here for a quick espresso or to spend the afternoon, you're always welcome."
+  },
+  "menu_highlights": {
+    "coffee": [
+      "Espresso",
+      "Cappuccino",
+      "Latte Macchiato",
+      "Filter Coffee",
+      "Specialty Blends"
+    ],
+    "food": [
+      "Daily Surprise Dish (Meat)",
+      "Daily Surprise Dish (Vegetarian)",
+      "Fresh Salads",
+      "Berliner Pastries",
+      "Breakfast Options",
+      "Lunch Specials"
+    ]
+  },
+  "reviews": [
+    {
+      "author": "Guest Review",
+      "rating": 5,
+      "text": "Omar, the heart and soul of this place, is incredibly warm and kind, always making you feel at home. Every day, he serves up a surprise dish—both meat and vegetarian options.",
+      "date": "2024"
+    },
+    {
+      "author": "Visitor",
+      "rating": 5,
+      "text": "Perfect spot after a long walk around Görlitzer Park. The atmosphere is peaceful and the coffee is excellent.",
+      "date": "2024"
+    },
+    {
+      "author": "Regular Customer",
+      "rating": 5,
+      "text": "Great coffee is their specialty, but everything here is wonderful. The salads are perfectly cooked and the Berliner pastries are authentic and delicious.",
+      "date": "2024"
+    }
+  ],
+  "location": {
+    "nearby": "Near Görlitzer Park",
+    "transport": "Easy access via public transport in Kreuzberg",
+    "maps_url": "https://www.google.com/maps/search/?api=1&query=Café%20La%20Tienda&query_place_id=ChIJibZaT_tPqEcRuC8d-MHBsTo"
+  },
+  "images_count": 10,
+  "languages": ["German", "Spanish", "English"]
+}
